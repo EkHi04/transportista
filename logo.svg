@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3b1fa8"/>
+      <stop offset="1" stop-color="#0a4da3"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#bg)"/>
+  <!-- 5x5 grid: the filled cells draw an "E" (nonogram style). Cell 112, gap 16, grid 624 wide, centred -->
+  <g transform="translate(200 200)">
+    <g fill="none" stroke="#ffffff" stroke-opacity=".28" stroke-width="6">
+      <rect x="128" y="128" width="112" height="112" rx="18"/><rect x="256" y="128" width="112" height="112" rx="18"/><rect x="384" y="128" width="112" height="112" rx="18"/><rect x="512" y="128" width="112" height="112" rx="18"/>
+      <rect x="512" y="256" width="112" height="112" rx="18"/>
+      <rect x="128" y="384" width="112" height="112" rx="18"/><rect x="256" y="384" width="112" height="112" rx="18"/><rect x="384" y="384" width="112" height="112" rx="18"/><rect x="512" y="384" width="112" height="112" rx="18"/>
+      <rect x="384" y="256" width="112" height="112" rx="18"/>
+    </g>
+    <g fill="#ffd21f">
+      <rect x="0" y="0" width="112" height="112" rx="18"/><rect x="128" y="0" width="112" height="112" rx="18"/><rect x="256" y="0" width="112" height="112" rx="18"/><rect x="384" y="0" width="112" height="112" rx="18"/><rect x="512" y="0" width="112" height="112" rx="18"/>
+      <rect x="0" y="128" width="112" height="112" rx="18"/>
+      <rect x="0" y="256" width="112" height="112" rx="18"/><rect x="128" y="256" width="112" height="112" rx="18"/><rect x="256" y="256" width="112" height="112" rx="18"/>
+      <rect x="0" y="384" width="112" height="112" rx="18"/>
+      <rect x="0" y="512" width="112" height="112" rx="18"/><rect x="128" y="512" width="112" height="112" rx="18"/><rect x="256" y="512" width="112" height="112" rx="18"/><rect x="384" y="512" width="112" height="112" rx="18"/><rect x="512" y="512" width="112" height="112" rx="18"/>
+    </g>
+    <rect x="512" y="256" width="112" height="112" rx="18" fill="#ff5c8a"/>
+  </g>
+</svg>
