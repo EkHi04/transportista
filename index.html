@@ -47,7 +47,7 @@ footer{border-top:1px solid var(--line);margin-top:24px}
 <div class="road" id="road" aria-hidden="true"><svg viewBox="0 0 116 60"><rect width="76" height="44" y="4" rx="3" fill="#fff"/><path d="M0 34h76v14H0z" fill="#d3d9e0"/><path d="M80 14h20q4 0 6 4l8 14q2 3 2 6v10H80z" fill="#ffc400"/><path d="M90 19h9q2 0 3 2l6 11H90z" fill="#16324f"/><path d="M4 48h110v4H4z" fill="#14181f"/><g fill="#14181f"><circle cx="17" cy="52" r="8"/><circle cx="36" cy="52" r="8"/><circle cx="97" cy="52" r="8"/></g><g fill="#aab3bd"><circle cx="17" cy="52" r="3"/><circle cx="36" cy="52" r="3"/><circle cx="97" cy="52" r="3"/></g></svg></div></header>
 <main id="app" class="in"></main>
 <footer><div class="in"><p><b>Origen de los datos: Ministerio de Transportes y Movilidad Sostenible.</b> Casos actualizados el 08-04-2026. <a href="https://www.transportes.gob.es/transporte-terrestre/examenes-y-formacion/competencia-profesional/casos-practicos-mercancias">Ver los casos originales</a></p>
-<p>Los enunciados, las respuestas y la solución son los oficiales. Las explicaciones son nuestras: es una versión de prueba y aún no las ha revisado un profesional. El Ministerio no participa en esta web ni la respalda.</p></div></footer>
+<p>Los enunciados, las respuestas y la solución son los oficiales. Las explicaciones son nuestras: es una versión de prueba y aún no las ha revisado un profesional. El Ministerio no participa en esta web ni la respalda. Contamos las visitas con GoatCounter, sin cookies ni datos personales.</p></div></footer>
 <script>{
 // <datos>
 // q: enunciado (texto o {t: tabla}); o: respuestas A-H por partes; s: solución; e: pasos [texto, cálculo]; t: consejo; w: por qué falla cada respuesta
@@ -146,4 +146,6 @@ app.addEventListener('click',async e=>{
     try{await navigator.clipboard.writeText(t);$('#msg').textContent='Copiado. Ya puedes pegarlo.'}catch{$('#msg').textContent='No se ha podido copiar. Este es el texto: '+t}}
 });
 pinta();
-}</script></body></html>
+}</script>
+<script data-goatcounter="https://equi.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body></html>
