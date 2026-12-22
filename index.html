@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Casos de transportista</title>
+<meta name="description" content="10 casos prácticos oficiales del examen de transportista, resueltos paso a paso. Gratis.">
+<meta property="og:title" content="Casos de transportista, explicados paso a paso">
+<meta property="og:description" content="10 casos prácticos oficiales del examen de competencia profesional, resueltos paso a paso. Gratis.">
+<meta name="claude:search" content="Práctica para el examen de competencia profesional de transporte de mercancías. Diez casos prácticos oficiales tipo test con ocho respuestas, corrección al momento y explicación paso a paso. Aspecto de señal de autovía azul, con un camión que avanza por la carretera.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0c1420);--ink:light-dark(#14181f,#eef2f7);--soft:light-dark(#eef1f4,#18243a);--line:light-dark(#8a94a3,#62718a);--blue:#0a4da3;--link:light-dark(#0a4da3,#8fc0ff);--ok:light-dark(#0b6b3a,#6fdc9f);--okbg:light-dark(#dff3e7,#10351f);--no:light-dark(#b3161b,#ff9c98);--nobg:light-dark(#fde6e5,#431a1c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Overpass,"Segoe UI",sans-serif;overflow-x:clip}
+header{background:var(--blue);color:#fff}
+.in{max-width:760px;margin:auto;padding:20px 16px}
+h1{font-size:clamp(30px,8vw,44px);line-height:1.05;font-weight:800;margin:0 0 6px}
+h2{font-size:24px;line-height:1.2;margin:0 0 12px}h3{font-size:19px;margin:24px 0 8px}
+header p{margin:0}p{margin:0 0 12px}
+.road{height:92px;position:relative;background:#3a3f47;overflow:hidden}
+.road::before{content:"";position:absolute;inset:auto 0 10px;height:5px;background:repeating-linear-gradient(90deg,#fff 0 34px,transparent 34px 62px)}
+.road svg{position:absolute;bottom:20px;width:116px;left:calc(8px + (100% - 132px)*var(--p,0));transition:left .6s}
+button{font:inherit;color:inherit;min-height:48px;border-radius:8px;border:2px solid var(--line);background:var(--bg);padding:10px 14px;cursor:pointer;text-align:left}
+button:focus-visible,a:focus-visible{outline:3px solid #ffc400;outline-offset:2px}
+h2:focus{outline:0}
+button:disabled{cursor:default}
+.main{background:var(--blue);border-color:var(--blue);color:#fff;font-weight:800;text-align:center;width:100%;margin-top:12px}
+.main:disabled{background:var(--soft);color:var(--ink);border-color:var(--line)}
+.opts{display:grid;gap:8px}.opts button{display:grid;grid-template-columns:30px minmax(0,1fr);width:100%}
+.opts b{font-weight:800}.opts span span{display:block}
+.opts [aria-pressed=true]{border-color:var(--link);background:var(--soft)}
+.opts .ok{border-color:var(--ok);background:var(--okbg)}.opts .no{border-color:var(--no);background:var(--nobg)}
+.opts em{font-style:normal;font-weight:600;grid-column:2}.ok em{color:var(--ok)}.no em{color:var(--no)}
+table{width:100%;border-collapse:collapse;margin:0 0 14px;font-size:16px}
+td{padding:7px 4px;border-bottom:1px solid var(--line)}td+td{text-align:right;white-space:nowrap;font-weight:600}
+.res{border-radius:8px;padding:14px;margin-top:20px;scroll-margin-top:12px}.res p:last-child{margin:0}.res.ok{background:var(--okbg)}.res.no{background:var(--nobg)}
+ol{padding-left:24px;margin:0}ol li{margin-bottom:14px}ol li::marker{font-weight:800}
+.calc{display:block;background:var(--soft);border-radius:6px;padding:8px 12px;margin-top:6px;font-weight:600}
+.tip{background:#ffc400;color:#14181f;border-radius:8px;padding:14px;margin-top:8px}
+small,footer{font-size:14px}a{color:var(--link)}
+.row{display:flex;flex-wrap:wrap;gap:8px}.row button{flex:1 1 90px;text-align:center}.row [aria-pressed=true]{border-color:var(--link);background:var(--soft);font-weight:800}
+.big{font-size:64px;font-weight:800;line-height:1}
+footer{border-top:1px solid var(--line);margin-top:24px}
+@media(prefers-reduced-motion:reduce){.road svg{transition:none}}
+</style></head><body>
+<header><div class="in"><h1>Casos de transportista</h1><p>10 casos oficiales de mercancías, explicados paso a paso</p></div>
+<div class="road" id="road" aria-hidden="true"><svg viewBox="0 0 116 60"><rect width="76" height="44" y="4" rx="3" fill="#fff"/><path d="M0 34h76v14H0z" fill="#d3d9e0"/><path d="M80 14h20q4 0 6 4l8 14q2 3 2 6v10H80z" fill="#ffc400"/><path d="M90 19h9q2 0 3 2l6 11H90z" fill="#16324f"/><path d="M4 48h110v4H4z" fill="#14181f"/><g fill="#14181f"><circle cx="17" cy="52" r="8"/><circle cx="36" cy="52" r="8"/><circle cx="97" cy="52" r="8"/></g><g fill="#aab3bd"><circle cx="17" cy="52" r="3"/><circle cx="36" cy="52" r="3"/><circle cx="97" cy="52" r="3"/></g></svg></div></header>
+<main id="app" class="in"></main>
+<footer><div class="in"><p><b>Origen de los datos: Ministerio de Transportes y Movilidad Sostenible.</b> Casos actualizados el 08-04-2026. <a href="https://www.transportes.gob.es/transporte-terrestre/examenes-y-formacion/competencia-profesional/casos-practicos-mercancias">Ver los casos originales</a></p>
+<p>Los enunciados, las respuestas y la solución son los oficiales. Las explicaciones son nuestras: es una versión de prueba y aún no las ha revisado un profesional. El Ministerio no participa en esta web ni la respalda.</p></div></footer>
+<script>{
+// <datos>
+// q: enunciado (texto o {t: tabla}); o: respuestas A-H por partes; s: solución; e: pasos [texto, cálculo]; t: consejo; w: por qué falla cada respuesta
+const CASOS=[
+{c:'1E05029',tema:'Umbral de rentabilidad',q:['Del análisis de la contabilidad de una empresa de transporte de mercancías por carretera se obtiene la siguiente información:','Costes fijos de la empresa: 154.602 euros.','Coste variable por tonelada-kilómetro: 0,78 euros.','Precio percibido por tonelada-kilómetro: 1,05 euros.','Indique en qué nivel de actividad se sitúa su umbral de rentabilidad.'],
+o:['554.200','572.600','354.200','372.600','245.150','145.150','748.300','648.300'].map(x=>[`En ${x} toneladas-kilómetro.`]),s:'B',
+e:[['El umbral de rentabilidad es el punto en el que ni ganas ni pierdes. Primero mira cuánto te queda limpio de cada tonelada-kilómetro: lo que cobras menos lo que te cuesta.','1,05 − 0,78 = 0,27 €'],['Con esos 0,27 € tienes que ir pagando los costes fijos. Divide los costes fijos entre lo que te queda de cada una.','154.602 ÷ 0,27 = 572.600 toneladas-kilómetro']],
+t:'Umbral = costes fijos ÷ (precio − coste variable).',w:{}},
+{c:'1D01005',tema:'IVA de una factura',q:['Una empresa de transporte de mercancías por carretera, especializada en el transporte de mercancías peligrosas, firma un contrato con una empresa de fabricación de productos químicos para efectuar el transporte de 150.000 kg de producción, valorada en 250.000 euros, desde su planta hasta los almacenes indicados por el comprador. El precio pactado para este servicio es de 16.900 euros.','El contrato incluye la obligación por parte del transportista de suscribir un seguro de transporte cuyo coste asciende al 0,25 % del valor de la mercancía y es repercutible al cliente.','Conteste a las siguientes cuestiones:','¿A cuánto asciende la base imponible correspondiente a este servicio de transporte a efectos del Impuesto sobre el Valor Añadido?','¿Qué tipo impositivo se deberá aplicar a la operación a efectos del Impuesto sobre el Valor Añadido?','¿A cuánto ascenderá la cuota de IVA?'],
+o:[['17.525 euros.','10 %.','1.752,50 euros.'],['17.525 euros.','21 %.','3.680,25 euros.'],['17.525 euros.','4 %.','701 euros.'],['16.900 euros.','10 %.','1.690 euros.'],['16.900 euros.','21 %.','3.549 euros.'],['16.900 euros.','4 %.','676 euros.'],['17.275 euros.','10 %.','1.727,50 euros.'],['17.275 euros.','21 %.','3.627,75 euros.']],s:'B',
+e:[['Calcula el seguro. Es un porcentaje del valor de la mercancía, no del precio del transporte.','250.000 × 0,25 % = 625 €'],['El seguro se lo cobras al cliente, así que se suma al precio. Eso es la base imponible: la cantidad sobre la que se calcula el IVA.','16.900 + 625 = 17.525 €'],['El transporte de mercancías lleva el IVA general, el 21 %.','17.525 × 21 % = 3.680,25 €']],
+t:'Todo lo que le cobras al cliente por el servicio entra en la base. Los 150.000 kg no hacen falta para nada.',
+w:{A:'El 10 % se aplica al transporte de viajeros, no al de mercancías.',C:'La base está bien, pero el tipo es el 21 %.',D:'Te falta sumar el seguro, y el 10 % es para viajeros.',E:'Has olvidado sumar el seguro: también se lo cobras al cliente.',F:'Te falta sumar el seguro, y el tipo es el 21 %.',G:'El seguro son 625 €, no 375 €, y el 10 % es para viajeros.',H:'El seguro son 625 €, no 375 €.'}},
+{c:'1E04003',tema:'Nóminas: gastos de personal',q:['Una empresa de transporte de mercancías por carretera recoge en las nóminas de sus conductores los siguientes conceptos y cuantías mensuales:','Salario base: 1.200 euros','Plus convenio: 250 euros','Plus dedicación: 100 euros.','El convenio del sector contempla el abono de tres gratificaciones extraordinarias que incluyen los conceptos salario base y plus convenio.','La retención practicada en concepto de Impuesto sobre la Renta de las Personas Físicas supone el 15 % de las retribuciones totales.','La empresa tiene quince conductores en plantilla.','Responda a las siguientes cuestiones:','¿Qué epígrafe de la Cuenta de Pérdidas y Ganancias debe incluir esos gastos?','¿Qué cuantía debe figurar en dicho epígrafe como consecuencia de esos gastos?'],
+o:['Gastos de personal.','Otros gastos de explotación.'].flatMap(g=>['348.750','292.612,50','344.250','296.437,50'].map(x=>[g,x+' euros.'])),s:'C',
+e:[['Los sueldos van siempre en «Gastos de personal».'],['Suma lo que cobra un conductor al mes y multiplícalo por 12.','(1.200 + 250 + 100) × 12 = 18.600 €'],['Suma las tres pagas extra. Ojo: llevan salario base y plus convenio, pero no el plus dedicación.','(1.200 + 250) × 3 = 4.350 €'],['Suma las dos cosas y multiplica por los 15 conductores.','(18.600 + 4.350) × 15 = 344.250 €']],
+t:'El IRPF no se resta. Es dinero del trabajador que la empresa ingresa en Hacienda por él: para la empresa, el gasto es el sueldo entero.',
+w:{A:'Has metido el plus dedicación en las pagas extra, y no lo llevan.',B:'Has restado el IRPF. Para la empresa el gasto es el sueldo bruto.',D:'Has restado el IRPF y, además, has metido el plus dedicación en las pagas extra.',E:'Los sueldos van en «Gastos de personal», y las extras no llevan el plus dedicación.',F:'Los sueldos van en «Gastos de personal», y el IRPF no se resta.',G:'La cuenta está bien, pero los sueldos van en «Gastos de personal».',H:'Los sueldos van en «Gastos de personal», el IRPF no se resta y las extras no llevan el plus dedicación.'}},
+{c:'1D01009',tema:'IVA del trimestre',q:['Una empresa de transporte de mercancías por carretera presenta, entre otros, los siguientes datos en su contabilidad, referidos al primer trimestre del ejercicio:',{t:[['INGRESOS','IMPORTE SIN IVA'],['Por prestación de servicios de transporte','68.950'],['GASTOS',''],['Arrendamiento de garaje','8.740'],['Electricidad','680'],['Teléfono','540'],['Reparaciones de vehículos','10.962'],['Carburante','15.384'],['Adquisición de 20 relojes para atención a clientes','2.500'],['Dietas de conductores','2.080'],['Otros suministros corrientes gravados al tipo general de IVA','9.790']]},'La empresa está incluida en el Régimen General del Impuesto sobre el Valor Añadido.','Calcule el resultado de la liquidación del Impuesto sobre el Valor Añadido correspondiente a este trimestre.'],
+o:['A ingresar 4.274,34','A ingresar 4.799,34','A compensar 2.785,16','A ingresar 2.785,16','A compensar 4.274,34','A compensar 4.799,34','A ingresar 4.362,54','A compensar 4.362,54'].map(x=>[x+' euros.']),s:'B',
+e:[['Calcula el IVA que has cobrado a tus clientes.','68.950 × 21 % = 14.479,50 €'],['Quita los gastos cuyo IVA no puedes restar. Los relojes son regalos a clientes y la ley no deja. Las dietas son dinero que das a tus conductores y aquí no llevan IVA.'],['Suma los demás gastos y calcula su IVA.','8.740 + 680 + 540 + 10.962 + 15.384 + 9.790 = 46.096 €'],['Este es el IVA que has pagado y sí puedes restar.','46.096 × 21 % = 9.680,16 €'],['Resta lo pagado a lo cobrado. Has cobrado más de lo que has pagado, así que lo ingresas en Hacienda.','14.479,50 − 9.680,16 = 4.799,34 € a ingresar']],
+t:'Busca siempre los gastos trampa: regalos a clientes y dietas.',
+w:{A:'Has restado el IVA de los relojes. Los regalos a clientes no se pueden deducir.',C:'Has cobrado más IVA del que has pagado, así que sale a ingresar, no a compensar.',E:'Has restado el IVA de los relojes y, además, sale a ingresar.',F:'La cuenta está bien, pero has cobrado más IVA del que has pagado: sale a ingresar.',G:'Has restado IVA de las dietas, y aquí no llevan.',H:'Has restado IVA de las dietas y, además, sale a ingresar.'}},
+{c:'1E07011',tema:'Intereses de un préstamo',q:['Una empresa dedicada al transporte de mercancías por carretera adquiere un vehículo nuevo al precio de 114.600 euros y financia el 80 % de su coste.','Las condiciones pactadas para el préstamo son las siguientes:','Plazo: 5 años.','Tasa de interés: 3,5 %.','Forma de devolución del capital prestado: íntegramente a la finalización del plazo.','Pago mensual de intereses.','Fecha de disposición del capital: 1 de junio.','Indique cuánto suman los intereses adeudados por el préstamo en el primer año natural.'],
+o:['802,20','2.339,75','4.011','3.208,80','1.871,80','334,25','267,40','467,95'].map(x=>[x+' euros.']),s:'E',
+e:[['Calcula cuánto dinero te prestan de verdad: solo el 80 %.','114.600 × 80 % = 91.680 €'],['Calcula los intereses de un año entero. Como el préstamo se devuelve todo al final, debes siempre lo mismo.','91.680 × 3,5 % = 3.208,80 €'],['Divide entre 12 para saber los de un mes.','3.208,80 ÷ 12 = 267,40 €'],['Cuenta los meses del primer año natural. De junio a diciembre, los dos incluidos, son 7.','267,40 × 7 = 1.871,80 €']],
+t:'«Año natural» significa hasta el 31 de diciembre, no doce meses desde que firmas.',
+w:{A:'Esos son los intereses de 3 meses. De junio a diciembre hay 7.',B:'Has calculado sobre el precio entero, pero solo se financia el 80 %.',C:'Has calculado un año completo y sobre el precio entero.',D:'Ese es el interés de un año completo, y aquí solo cuentan 7 meses.',F:'Ese es el interés de un solo mes y sobre el precio entero.',G:'Ese es el interés de un solo mes. Falta multiplicar por 7.',H:'Has calculado sobre el 20 % que paga la empresa, no sobre el 80 % prestado.'}},
+{c:'1E07006',tema:'Coste anual de los conductores',q:['Una empresa de transporte de mercancías por carretera tiene tres conductores en plantilla, cuyos recibos de nómina recogen la siguiente información:','Seguridad Social a cargo del trabajador: 103 euros','Retención por IRPF: 15 %','Neto a percibir: 1.299,50 euros.','La cuota empresarial de Seguridad Social asciende al 33,5 %.','Los trabajadores perciben anualmente 15 pagas iguales.','Indique cuál es el coste total anual del personal conductor.'],
+o:['30.614,69','74.250','24.750','68.797,05','22.932,35','99.123,75','33.041,25','91.844,07'].map(x=>[x+' euros.']),s:'F',
+e:[['Te dan el sueldo neto y necesitas el bruto, así que vas hacia atrás. Primero devuelve los 103 € de Seguridad Social.','1.299,50 + 103 = 1.402,50 €'],['Esa cantidad es el 85 % del bruto, porque le han quitado el 15 % de IRPF. Divide entre 0,85.','1.402,50 ÷ 0,85 = 1.650 € brutos'],['Suma la Seguridad Social que paga la empresa, el 33,5 %.','1.650 × 1,335 = 2.202,75 €'],['Multiplica por las 15 pagas y por los 3 conductores.','2.202,75 × 15 × 3 = 99.123,75 €']],
+t:'Para deshacer un descuento del 15 % se divide entre 0,85. Sumar el 15 % al neto está mal.',
+w:{A:'Has olvidado los 103 € de Seguridad Social, y es el coste de un solo conductor.',B:'Falta la Seguridad Social que paga la empresa, el 33,5 %.',C:'Es un solo conductor y falta la Seguridad Social que paga la empresa.',D:'Faltan los 103 € al volver al bruto y la Seguridad Social de la empresa.',E:'Es un solo conductor, y faltan los 103 € y la Seguridad Social de la empresa.',G:'La cuenta está bien, pero es de un solo conductor y hay tres.',H:'Has olvidado los 103 € de Seguridad Social del trabajador al volver al bruto.'}},
+{c:'1E04020',tema:'Venta de un camión usado',q:['Una sociedad anónima dedicada al transporte de mercancías por carretera vende uno de sus vehículos, que fue adquirido nuevo, en el marco de un proceso de renovación de la flota. Los datos referidos a dicho vehículo, que figuran en la contabilidad de la empresa, son los siguientes:','Precio de adquisición: 134.068 euros, IVA incluido.','Tiempo de funcionamiento en la empresa: 8 años y 5 meses.','Precio de venta: 32.065 euros, IVA incluido.','La sociedad aplica un coeficiente lineal del 12 % para amortizar su inmovilizado material, estimando un valor residual nulo.','Indique qué importe debe figurar en el apartado Deterioro y resultado por enajenaciones del inmovilizado de la Cuenta de Pérdidas y Ganancias.'],
+o:['84.300','-84.300','-32.065','32.065','-27.608','27.608','-26.500','26.500'].map(x=>[x+' euros.']),s:'H',
+e:[['Quita el IVA a los dos precios. Como están con el IVA incluido, divide entre 1,21.','134.068 ÷ 1,21 = 110.800 € · 32.065 ÷ 1,21 = 26.500 €'],['Mira cuánto tarda en amortizarse, es decir, en perder todo su valor en los libros. Al 12 % al año:','100 ÷ 12 = 8,33 años (8 años y 4 meses)'],['El camión tiene 8 años y 5 meses: ya está amortizado del todo. En los libros vale 0 €.'],['El resultado es lo que cobras menos lo que vale en los libros. Es positivo porque ganas.','26.500 − 0 = 26.500 €']],
+t:'Antes de hacer cuentas largas, comprueba si ya está amortizado del todo. Aquí te ahorra casi todo el trabajo.',
+w:{A:'Has restado el precio de venta al de compra. Falta contar la amortización.',B:'Falta contar la amortización: en los libros el camión ya vale 0 €.',C:'Falta quitar el IVA y, además, es una ganancia: va en positivo.',D:'Falta quitar el IVA al precio de venta.',G:'La cuenta está bien, pero es una ganancia: va en positivo.'}},
+{c:'1D04047',tema:'Impuesto sobre Sociedades',q:['Una sociedad anónima dedicada al transporte de mercancías por carretera registra, entre otros, los siguientes datos en su cuenta de pérdidas y ganancias:',{t:[['Importe neto de la cifra de negocios','247.800'],['Prestaciones de servicios','247.800'],['Aprovisionamientos','-75.700'],['Gastos de personal','-99.240'],['Otros gastos de explotación','-35.100'],['Amortización del inmovilizado','-24.840'],['Ingresos financieros','1.870']]},'La amortización del inmovilizado se ha calculado aplicando los coeficientes de amortización lineal contemplados en la Ley del Impuesto sobre Sociedades.','En el apartado Otros gastos de explotación se han contabilizado 4.300 euros pagados en concepto de sanciones por infracción de la normativa de transporte.','Determine la cuota íntegra del Impuesto sobre Sociedades que resulta de estos datos, considerando que la sociedad tributa al tipo general, no puede aplicar los incentivos fiscales del régimen especial de entidades de reducida dimensión y en el periodo impositivo inmediato anterior el importe neto de su cifra de negocios fue de 12.400.000 euros.'],
+o:['3.818','2.098','2.958','5.727','4.437','2.622,50','4.772,50','3.697,50'].map(x=>[x+' euros.']),s:'G',
+e:[['Calcula el beneficio: ingresos menos gastos. «Prestaciones de servicios» es lo mismo que la cifra de negocios, no lo sumes dos veces.','247.800 − 75.700 − 99.240 − 35.100 − 24.840 + 1.870 = 14.790 €'],['Las multas no sirven para pagar menos impuestos. Como estaban restadas, hay que volver a sumarlas.','14.790 + 4.300 = 19.090 €'],['Aplica el tipo general, que es el 25 %.','19.090 × 25 % = 4.772,50 €']],
+t:'Si ves multas o sanciones en un caso de Sociedades, súmalas al beneficio.',
+w:{A:'El tipo general es el 25 %, no el 20 %.',B:'Las multas se suman, no se restan otra vez, y el tipo es el 25 %.',C:'Falta sumar las multas, y el tipo es el 25 %.',D:'El tipo general es el 25 %, no el 30 %.',E:'Falta sumar las multas, y el tipo es el 25 %.',F:'Has restado las multas otra vez. Hay que sumarlas.',H:'Falta sumar los 4.300 € de multas, que no son deducibles.'}},
+{c:'1E04018',tema:'Resultado de explotación',q:['Una empresa de transporte de mercancías por carretera registra los siguientes datos en su contabilidad anual:','Prestaciones de servicios: 589.650 euros','Gastos de personal: 205.120 euros','Otros gastos por servicios exteriores: 240.300 euros','Clientes: 48.745','Proveedores: 26.141','Amortización del inmovilizado: 47.566 euros','Amortización acumulada: 179.398 euros','Deterioro y resultado por enajenaciones del inmovilizado: 67.200 euros','Impuestos sobre beneficios: 46.320 euros.','¿Qué importe debe figurar como resultado de explotación en su Cuenta de Pérdidas y Ganancias?'],
+o:['29.464','163.864','96.664','-35.168','32.032','-102.368','186.468','141.260'].map(x=>[x+' euros.']),s:'B',
+e:[['Separa lo que no toca. Clientes, proveedores y amortización acumulada son del balance, no de esta cuenta. El impuesto se resta más tarde.'],['Empieza por los ingresos y resta los gastos del año: personal, servicios exteriores y amortización.','589.650 − 205.120 − 240.300 − 47.566 = 96.664 €'],['Suma el resultado por enajenaciones. Viene en positivo, así que es una ganancia.','96.664 + 67.200 = 163.864 €']],
+t:'La amortización del año es un gasto. La acumulada es la suma de todos los años y no va en esta cuenta.',
+w:{A:'Has restado la ganancia por enajenaciones en vez de sumarla.',C:'Te falta sumar los 67.200 € de enajenaciones.',D:'Has usado la amortización acumulada en vez de la del año, y falta la ganancia por enajenaciones.',E:'Has usado la amortización acumulada en vez de la del año.',F:'Has usado la amortización acumulada y has restado la ganancia por enajenaciones.',G:'Has metido clientes y proveedores en la cuenta. Son del balance.',H:'Has metido clientes y proveedores en la cuenta. Son del balance.'}},
+{c:'1C04102',tema:'Tiempos de conducción y descanso',q:['El Sr. Alonso conduce habitualmente el vehículo matrícula XXXX MNB, de 28 Tm de MMA.','El Sr. Alonso, en el mes de julio, efectuó los siguientes descansos semanales:','Semana 1: 37 horas.','Semana 2: 48 horas.','A su vez, en la primera semana, condujo 52 horas y la segunda semana, 28.','El día 17 de julio efectuó la siguiente actividad laboral:','De 06:00 a 07:00: conducción.','Pausa/descanso','De 07:20 a 08:50, conducción.','Pausa/descanso.','De 09:25 a 09:45: conducción.','Pausa/descanso.','De 10:20 a 14:30: conducción.','RESPONDA A LAS SIGUIENTES CUESTIONES:','¿Cuál es el descanso semanal mínimo que debe realizar la tercera semana de julio para no cometer una infracción?','¿Cuántas horas, como máximo, podría conducir la tercera semana de julio?','¿Cometió alguna infracción el Sr. Alonso, el día 17 de julio, en relación con los tiempos de conducción?'],
+o:[['24 horas más la compensaciones de las dos semanas anteriores.','52 horas.','No.'],['45 horas.','52 horas.','Sí.'],['45 horas.','56 horas.','No.'],['24 horas más la compensaciones de las dos semanas anteriores.','56 horas.','Sí.'],['24 horas.','44 horas.','Sí.'],['24 horas.','56 horas.','No.'],['24 horas.','44 horas.','No.'],['45 horas.','52 horas.','Sí.']],s:'F',
+e:[['Descanso semanal. El normal es de 45 horas y el reducido, de al menos 24. Como regla general, no puedes hacer dos reducidos seguidos. La semana 2 descansó 48, que es normal, así que la 3 puede ser reducida: 24 horas.'],['Las 8 horas que le faltaron la semana 1 hay que devolverlas, pero hay plazo hasta el final de la tercera semana siguiente, la semana 4. Todavía no es obligatorio.','45 − 37 = 8 horas pendientes'],['Horas de conducción. Hay dos límites: 90 horas en dos semanas seguidas y 56 en una semana. Manda el más pequeño: 56 horas.','90 − 28 = 62 horas, pero el tope semanal es 56'],['El día 17. Cada 4 horas y media al volante toca parar 45 minutos, o partirlos en 15 y después 30. Primero para 20 minutos y luego 35: vale, y el contador vuelve a cero a las 09:25.'],['Desde las 09:25 conduce otras 4 horas y media justas: 20 minutos más 4 horas y 10 minutos. Llega al límite, pero no lo pasa. En todo el día conduce 7 horas, menos de las 9 permitidas.']],
+t:'Si partes la pausa, el orden importa: primero la de 15 y después la de 30. Al revés no vale.',w:{}}
+];
+// </datos>
+const $=s=>document.querySelector(s),app=$('#app'),L='ABCDEFGH',K='transportista-1';
+let r={};try{r=JSON.parse(localStorage.getItem(K))||{}}catch{}
+let i=CASOS.findIndex(c=>!r[c.c]),sel='',util='';
+if(i<0)i=CASOS.length;
+const save=()=>{try{localStorage.setItem(K,JSON.stringify(r))}catch{}};
+const bloque=b=>b.t?`<table>${b.t.map(f=>`<tr>${f.map(x=>`<td>${x}</td>`).join('')}</tr>`).join('')}</table>`:`<p>${b}</p>`;
+const aciertos=()=>CASOS.filter(c=>r[c.c]===c.s).length;
+function pinta(foco){
+  $('#road').style.setProperty('--p',CASOS.filter(c=>r[c.c]).length/CASOS.length);
+  i<CASOS.length?caso():fin();
+  if(foco){scrollTo(0,0);$('h2').focus({preventScroll:true})}
+}
+function caso(){
+  const c=CASOS[i],d=r[c.c],bien=c.o[L.indexOf(c.s)];
+  // en casos con varias preguntas, marca qué partes de tu respuesta estaban bien
+  const parte=(x,p,l)=>bien.length<2?x:`${L[p]}) ${x}${l===d&&d!==c.s?(x===bien[p]?' ✓':' ✗'):''}`;
+  app.innerHTML=`<p>Caso ${i+1} de ${CASOS.length}</p><h2 tabindex="-1">${c.tema}</h2>${c.q.map(bloque).join('')}
+  <h3>Elige una respuesta</h3><div class="opts">${c.o.map((o,n)=>{const l=L[n],k=d?(l===c.s?'ok':l===d?'no':''):'';
+    return `<button data-o="${l}" class="${k}" aria-pressed="${(d||sel)===l}" ${d?'disabled':''}><b>${l}</b><span>${o.map((x,p)=>`<span>${parte(x,p,l)}</span>`).join('')}</span>${k?`<em>${k==='ok'?'Respuesta correcta':'Tu respuesta'}</em>`:''}</button>`}).join('')}</div>
+  ${d?`<div id="res" class="res ${d===c.s?'ok':'no'}" role="status"><p><b>${d===c.s?'¡Bien! Has acertado.':`No es la ${d}. La correcta es la ${c.s}.`}</b></p>${c.w[d]?`<p>${c.w[d]}</p>`:''}</div>
+  <h3>Paso a paso</h3><ol>${c.e.map(([t,k])=>`<li>${t}${k?`<span class="calc">${k}</span>`:''}</li>`).join('')}</ol>
+  <div class="tip"><b>Para el examen:</b> ${c.t}</div><button class="main" id="sig">${CASOS.every(x=>r[x.c])?'Ver mi resultado':'Siguiente caso'}</button>`
+  :`<button class="main" id="ok" ${sel?'':'disabled'}>${sel?`Comprobar la ${sel}`:'Elige una respuesta'}</button>`}
+  <p style="margin-top:14px"><small>Código oficial del caso: ${c.c}</small></p>`;
+}
+function fin(){
+  app.innerHTML=`<h2 tabindex="-1">Has llegado al final</h2><p><span class="big">${aciertos()}</span> de ${CASOS.length} casos acertados</p>
+  <h3>Tus casos</h3><div class="opts">${CASOS.map((c,n)=>`<button data-ir="${n}"><b>${n+1}</b><span>${c.tema}: ${r[c.c]===c.s?'acertado':'fallado'}</span></button>`).join('')}</div>
+  <h3>¿Te han servido las explicaciones?</h3><div class="row">${['Mucho','Regular','Nada'].map(x=>`<button data-u="${x}" aria-pressed="${util===x}">${x}</button>`).join('')}</div>
+  <button class="main" id="copia">Copiar mi resultado</button><p id="msg" role="status" style="margin-top:8px">Pégalo en el grupo o mándaselo a quien te pasó el enlace.</p>
+  <button id="otra">Empezar de nuevo</button>`;
+}
+app.addEventListener('click',async e=>{
+  const b=e.target.closest('button');if(!b)return;
+  if(b.dataset.o){sel=b.dataset.o;caso();$(`[data-o=${sel}]`).focus({preventScroll:true})}
+  else if(b.id==='ok'){r[CASOS[i].c]=sel;sel='';save();pinta();$('#res').scrollIntoView({block:'start'})}
+  else if(b.id==='sig'){i=CASOS.findIndex(c=>!r[c.c]);if(i<0)i=CASOS.length;pinta(1)}
+  else if(b.dataset.ir){i=+b.dataset.ir;pinta(1)}
+  else if(b.dataset.u){util=b.dataset.u;fin();$(`[data-u=${util}]`).focus({preventScroll:true})}
+  else if(b.id==='otra'){r={};util='';save();i=0;pinta(1)}
+  else if(b.id==='copia'){const t=`He acertado ${aciertos()} de ${CASOS.length} casos de transportista.${util?` ¿Me han servido las explicaciones? ${util}.`:''}`;
+    try{await navigator.clipboard.writeText(t);$('#msg').textContent='Copiado. Ya puedes pegarlo.'}catch{$('#msg').textContent='No se ha podido copiar. Este es el texto: '+t}}
+});
+pinta();
+}</script></body></html>
